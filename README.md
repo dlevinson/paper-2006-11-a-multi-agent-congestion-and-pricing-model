@@ -1,5 +1,9 @@
 # A Multi-Agent Congestion And Pricing Model
 
+## Contribution
+
+This paper formulates congestion and road pricing as an N-player game rather than treating traffic as an undifferentiated flow. Numerical experiments connect individual departure and pricing decisions to queues, costs, and equilibrium outcomes, extending the classical bottleneck model with explicit strategic interaction among heterogeneous travelers.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2006-11`
